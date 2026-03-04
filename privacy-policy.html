@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recall — Privacy Policy</title>
+  <style>
+    body { max-width: 680px; margin: 60px auto; padding: 0 24px; font-family: Georgia, serif; color: #1a1a2e; line-height: 1.8; font-size: 16px; }
+    h1 { font-size: 24px; margin-bottom: 4px; }
+    h2 { font-size: 17px; margin-top: 36px; margin-bottom: 8px; }
+    p, ul { margin-bottom: 16px; }
+    ul { padding-left: 20px; }
+    .updated { font-size: 13px; color: #9ca3af; margin-bottom: 40px; }
+    a { color: #d97706; }
+  </style>
+</head>
+<body>
+
+  <h1>Privacy Policy</h1>
+  <div class="updated">Last updated: March 2025</div>
+
+  <p>Recall ("the Extension") is a browser extension that captures the pages you visit and lets you search across them locally. This policy explains what data the Extension collects, how it is stored, and what it is never used for.</p>
+
+  <h2>What data is collected</h2>
+  <p>When you visit a web page, the Extension captures and stores the following information <strong>locally on your device</strong>:</p>
+  <ul>
+    <li>Page title</li>
+    <li>Page URL</li>
+    <li>Domain name</li>
+    <li>A short text excerpt from the page (up to ~800 characters)</li>
+    <li>The date and time of the visit</li>
+  </ul>
+
+  <h2>Where data is stored</h2>
+  <p>All captured data is stored exclusively in your browser's local storage (<code>chrome.storage.local</code>). It never leaves your device. There is no server, no cloud, and no database outside of your own machine.</p>
+
+  <h2>What data is never collected</h2>
+  <ul>
+    <li>Passwords, form inputs, or payment information</li>
+    <li>Screenshots or screen recordings</li>
+    <li>Personal account information</li>
+    <li>Data from excluded domains (e.g. banking, email — configurable by you)</li>
+    <li>Browsing data from private / incognito windows</li>
+    <li>Any data from <code>chrome://</code>, <code>file://</code>, or extension pages</li>
+  </ul>
+
+  <h2>Data sharing</h2>
+  <p>The Extension does not share, sell, transmit, or disclose your data to any third party — ever. No analytics. No crash reporting. No telemetry of any kind.</p>
+
+  <h2>Data retention and deletion</h2>
+  <p>You are in full control of your data. You can delete individual entries, wipe all data, or uninstall the Extension at any time. Uninstalling the Extension permanently removes all stored data from your browser.</p>
+
+  <h2>Permissions</h2>
+  <p>The Extension requests the following browser permissions:</p>
+  <ul>
+    <li><strong>storage</strong> — to save captured pages locally in your browser</li>
+    <li><strong>unlimitedStorage</strong> — to allow storage beyond the default 5 MB cap</li>
+    <li><strong>tabs</strong> — to read the active tab's URL when capturing a page</li>
+    <li><strong>content scripts on all URLs</strong> — to extract readable text from pages you visit</li>
+  </ul>
+  <p>None of these permissions are used to transmit data outside your device.</p>
+
+  <h2>Children's privacy</h2>
+  <p>This Extension is not directed at children under the age of 13 and does not knowingly collect data from children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy is updated, the "Last updated" date at the top of this page will change. Continued use of the Extension after changes constitutes acceptance of the updated policy.</p>
+
+  <h2>Contact</h2>
+  <p>If you have questions about this privacy policy, please open an issue on the project's GitHub repository.</p>
+
+</body>
+</html>
